@@ -1,0 +1,10 @@
+{
+  "name": "Falodi Makeover & Beauty Academy",
+  "short_name": "Falodi Makeover",
+  "description": "Kota's premier beauty parlour & professional beauty academy.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#1a1a1a",
+  "icons": []
+}
