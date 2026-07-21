@@ -43,8 +43,10 @@ export const site = {
     { day: "Sunday", time: "11:00 AM – 6:00 PM" },
   ],
 
+  instagramHandle: "@falodi_makeover_3",
+
   social: {
-    instagram: "https://instagram.com/falodimakeover",
+    instagram: "https://www.instagram.com/falodi_makeover_3",
     facebook: "https://facebook.com/falodimakeover",
     youtube: "https://youtube.com/@falodimakeover",
   },
