@@ -180,7 +180,7 @@ export default function HomePage() {
       <Section className="bg-cream pt-0">
         <div className="flex flex-col items-center">
           <SectionHeading
-            eyebrow="@falodimakeover"
+            eyebrow={site.instagramHandle}
             title="Follow our latest work"
             intro="A glimpse of our makeovers, student creations and academy life."
           />
